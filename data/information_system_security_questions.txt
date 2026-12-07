@@ -1,3 +1,5 @@
+AI-GENERATED ANSWERS DISCLAIMER: Responses added to questions marked “mark all that apply” are AI-generated study suggestions, not instructor-verified solutions. Check them against official course materials.
+
 [2024-02-08 | Part I | Question 1]
 Security in deep, need to know and least privilege principles.
 
@@ -122,6 +124,7 @@ What is CTS (mark all that apply):
 ◦ An application mode for asymmetric encryption algorithms
 ◦ An encryption mode best-suited for high-speed networks
 ◦ An encryption mode best-suited for memory devices
+AI-generated answer(s): B
 
 [2025-02-17 | Part I | Question 2]
 In which way does IPsec provide protection against replay attacks? (mark all that apply):
@@ -130,6 +133,7 @@ In which way does IPsec provide protection against replay attacks? (mark all tha
 ◦ By counting how many packets have been received and comparing this number against a specific field in the AH or ESP headers
 ◦ By exploiting a moving window (packets received outside this window are dropped)
 ◦ By exploiting a moving window (packets received outside this window are accepted)
+AI-generated answer(s): B, D
 
 [2025-02-17 | Part I | Question 3]
 Why would a Certification Authority (CA) revoke a user certificate? (mark all that apply):
@@ -139,6 +143,7 @@ Why would a Certification Authority (CA) revoke a user certificate? (mark all th
 ◦ If the CA's private key has been compromised
 ◦ If the CA discovered that the subject presented a fake identity
 ◦ None of the above
+AI-generated answer(s): B, D, E
 
 [2025-02-17 | Part I | Question 4]
 Which category does ECDH-384 belong to? (mark all that apply):
@@ -148,6 +153,7 @@ Which category does ECDH-384 belong to? (mark all that apply):
 ◦ Private key cryptography
 ◦ Symmetric cryptosystems
 ◦ Asymmetric cryptosystems
+AI-generated answer(s): C, F
 
 [2025-02-17 | Part I | Question 5]
 What kind of security attacks can be mounted by exploiting ICMP (mark all that apply):
@@ -157,6 +163,7 @@ What kind of security attacks can be mounted by exploiting ICMP (mark all that a
 ◦ DoS
 ◦ Fraggle
 ◦ Replay
+AI-generated answer(s): A, C, D
 
 [2025-02-17 | Part I | Question 6]
 Explain what the purpose of the nmap tool is and describe two (and no more than two) different operations that it can perform and explain how they are related to cybersecurity.
@@ -281,6 +288,7 @@ The need-to-know concept states that: (mark all that apply):
 ◦ The user must know the minimum necessary to perform normal activities
 ◦ The user must know the minimum necessary to perform privileged activities
 ◦ ?
+AI-generated answer(s): A, B
 
 [2026-01-30 | Part I | Question 3]
 Mark the balanced cryptosystem(s):
