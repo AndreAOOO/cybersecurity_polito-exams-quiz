@@ -1,0 +1,362 @@
+[2024-02-08 | Part I | Question 1]
+Security in deep, need to know and least privilege principles.
+
+[2024-02-08 | Part I | Question 2]
+DHCP protocol: attacks, pros and cons.
+
+[2024-02-08 | Part I | Question 3]
+Dual home gateway: pros and cons.
+
+[2024-02-08 | Part I | Question 4]
+TOTP: pros and cons.
+
+[2024-02-08 | Part I | Question 5]
+Two companies in business wish to protect their messages (exchanged via an unprotected TCP/IP network) by providing confidentiality, integrity, and data authentication. Assuming that the companies do not have access to any secure channel or data format but share a password pwd (10 alphanumeric characters long) and can use only basic symmetric encryption, hash algorithms, and auxiliary mathematical functions (but not asymmetric encryption), suggest a possible solution for protecting a message M and write the formula to generate the protected message P.
+
+------------------------------------------------------------
+
+[2024-02-21 | Part I | Question 1]
+Talk about nmap and tell how it can be used in cybersecurity.
+
+[2024-02-21 | Part I | Question 2]
+Explain what is the asymmetric CRA protocol and describe its steps.
+
+[2024-02-21 | Part I | Question 3]
+Draw the 802.1x schema and explain its steps.
+
+[2024-02-21 | Part I | Question 4]
+Talk about IDS.
+
+------------------------------------------------------------
+
+[2024-06-27 | Part I | Question 1]
+Explain the steps and operations needed to verify the validity of a digital signature S (computed with RSA-2048 and SHA-256) over a document D. Assume that the X.509 certificate C of the signer is available and trusted. Whenever possible, write the formula corresponding to the operation described.
+
+[2024-06-27 | Part I | Question 2]
+Explain the ARP poisoning attack and tell which high-level attacks can be implemented.
+
+[2024-06-27 | Part I | Question 3]
+Explain what is the asymmetric CRA protocol and describe its steps.
+
+[2024-06-27 | Part I | Question 4]
+Draw the schema of screened host firewall architecture, explain the type of its components and discuss advantages and disadvantages.
+
+[2024-06-27 | Part I | Question 5]
+Draw the schema of a basic VPN IPsec architecture, explain this configuration and discuss advantages and disadvantages.
+
+[2024-06-27 | Part I | Question 6]
+A consultant suggests to control accesses using TLS client authentication rather than the current solution based on HTML authentication forms. Describe the two approaches and discuss their advantages and disadvantages.
+
+------------------------------------------------------------
+
+[Simulation January 2025 | Part I | Question 1]
+Explain the steps and operations needed to verify the validity of a digital signature S (computed with RSA-2048 and SHA-256) over a document D. Assume that the X.509 certificate C of the signer is available and trusted. Whenever possible, write the formula corresponding to the operation described.
+
+[Simulation January 2025 | Part I | Question 2]
+Briefly explain how the DHCP protocol works, identify its weaknesses, and describe which kind of attacks can be performed by exploiting those weaknesses.
+
+[Simulation January 2025 | Part I | Question 3]
+(SE) Define the term "sociotechnical system" and explain its relevance in understanding cybersecurity challenges.
+
+[Simulation January 2025 | Part I | Question 4]
+(SE) A freelance journalist receives an email invitation to join an exclusive webinar on investigative reporting, hosted by a reputable media organisation. The email includes a link to register, which redirects them to a fake website requesting personal and professional details. How could the journalist have recognised this as a social engineering attack, and what sociological, psychological and communication tactics might have played a relevant role in influencing the target?
+
+------------------------------------------------------------
+
+[2025-01-31 | Part I | Question 1]
+AAA stands for:
+◦ Authentication, Authorization, Access Control = identify the user, then verify if it is authorized, and finally permit or deny access
+◦ Authentication, Authorization, Availability = identify the user, then verify if it is authorized and guarantee the availability of the system
+◦ Availability, Authentication, Authorization = check if the system is available, then identify the user, and finally verify if it is authorized
+◦ Authentication, Authentication, Authorization = identify the user twice (e.g., via a normal password and then with a one-time password), then permit or deny access
+◦ Authentication, Authorization, Accounting = identify the user, then verify if it is authorized, and record the user activity towards the system (e.g., time when the user connected and disconnected)
+
+[2025-01-31 | Part I | Question 2]
+The defence-in-depth concept is related to:
+◦ Placing the defence as far as possible from the attacker
+◦ Placing the defence as close as possible to the attacker
+◦ Attacking the enemy in depth (i.e., penetrating its network before it can start its attack)
+◦ Creating multiple defence lines
+◦ None of above
+
+[2025-01-31 | Part I | Question 3]
+What is the minimum acceptable length (in bits) for the following cryptographic parameters in 2025?
+- Key for symmetric encryption:
+- Key for asymmetric encryption:
+- Output of a hash function:
+
+[2025-01-31 | Part I | Question 4]
+Briefly explain how the DHCP protocol works, by identifying its weaknesses, and describe which kind of attacks can be performed by exploiting these weaknesses.
+
+[2025-01-31 | Part I | Question 5]
+A user U must decide if to protect a file F with a MAC or with a digital signature. Describe - with support of formulas - the operations to be performed in each case and list the relative advantages and disadvantages.
+
+[2025-01-31 | Part I | Question 6]
+List all the security properties offered by TLS protocol. For each property tell: (a) if it is compulsory or optional (b) by which technique it is implemented (c) which parameters (if any) are used in implementing the technique.
+
+[2025-01-31 | Part I | Question 7]
+Draw the scheme of a dual-homed gateway firewall architecture, explain the functionality of its various components and their configurations, and discuss advantages and disadvantages of this architecture.
+
+[2025-01-31 | Part I | Question 8]
+Explain what the window of exposure is, which are the major phases, and who (category of person) and upon which phase(s) can act to minimize the window.
+
+[2025-01-31 | Part I | Question 9]
+(SE) After clarifying who coined the term, provide a precise definition of the concept of "sociological imagination". Finally, briefly argue how this concept can be applied in the field of Social Engineering.
+
+[2025-01-31 | Part I | Question 10]
+(SE) In a small town, several residents have reported receiving emails claiming to be from the mayor's office. These emails request recipients to verify their personal information in order to process a new tax rebate programme. Local authorities are investigating the incident. Analyse this situation using the concepts of "norms" and "roles", and propose sociologically informed prevention strategies.
+
+[2025-01-31 | Part I | Question 11]
+(SE, AISS) Regarding the 10th definition of cybersecurity, explain the meaning of "misalignment between de facto and de jure property rights". Support your explanation with examples.
+
+[2025-01-31 | Part I | Question 12]
+(SE, AISS) Analyse a case similar to the one in the simulation, discussing latent variables and Cialdini's principles, and propose socio-technical solutions.
+
+------------------------------------------------------------
+
+[2025-02-17 | Part I | Question 1]
+What is CTS (mark all that apply):
+◦ The certificate trust system
+◦ The certificate transparency system
+◦ An application mode for symmetric encryption algorithms
+◦ An application mode for asymmetric encryption algorithms
+◦ An encryption mode best-suited for high-speed networks
+◦ An encryption mode best-suited for memory devices
+
+[2025-02-17 | Part I | Question 2]
+In which way does IPsec provide protection against replay attacks? (mark all that apply):
+◦ By a sequence number, inserted in the IP packet
+◦ By a sequence number, inserted in the AH or ESP headers
+◦ By counting how many packets have been received and comparing this number against a specific field in the AH or ESP headers
+◦ By exploiting a moving window (packets received outside this window are dropped)
+◦ By exploiting a moving window (packets received outside this window are accepted)
+
+[2025-02-17 | Part I | Question 3]
+Why would a Certification Authority (CA) revoke a user certificate? (mark all that apply):
+◦ If the subject's public key has been compromised
+◦ If the subject's private key has been compromised
+◦ If the CA's public key has been compromised
+◦ If the CA's private key has been compromised
+◦ If the CA discovered that the subject presented a fake identity
+◦ None of the above
+
+[2025-02-17 | Part I | Question 4]
+Which category does ECDH-384 belong to? (mark all that apply):
+◦ Cryptographic hash
+◦ Secret-key cryptography
+◦ Public key cryptography
+◦ Private key cryptography
+◦ Symmetric cryptosystems
+◦ Asymmetric cryptosystems
+
+[2025-02-17 | Part I | Question 5]
+What kind of security attacks can be mounted by exploiting ICMP (mark all that apply):
+◦ Smurfing
+◦ MITM
+◦ Reply
+◦ DoS
+◦ Fraggle
+◦ Replay
+
+[2025-02-17 | Part I | Question 6]
+Explain what the purpose of the nmap tool is and describe two (and no more than two) different operations that it can perform and explain how they are related to cybersecurity.
+
+[2025-02-17 | Part I | Question 7]
+Explain what is the asymmetric CRA protocol, describe its steps with the computations performed (at each side) and the messages exchanged, then comment upon its strong and weak points.
+
+[2025-02-17 | Part I | Question 8]
+Draw the schema of an IPsec Basic VPN architecture, explain the configuration of its components and discuss its advantages and disadvantages.
+
+[2025-02-17 | Part I | Question 9]
+Explain what is an IDS, which types of IDS exist, and which principles their operations can be based upon.
+
+[2025-02-17 | Part I | Question 10]
+A company wants to perform user authentication for access to its HTTP server, equipped with TLS. Describe the possible alternative solutions, assuming that no other element can be configured but the server itself. For each solution discuss advantages and disadvantages.
+
+[2025-02-17 | Part I | Question 11]
+(SE) Define cyber-enabled crimes and cyber-dependent crimes, explaining the key difference between the two categories. Provide one example for each and try to illustrate your answers.
+
+[2025-02-17 | Part I | Question 12]
+(SE) A water utility company suffered a major ransomware attack that disrupted services for several days leaving customers without access to water. In the aftermath, it was revealed that during a prior board meeting, executives declared the company's cybersecurity sufficient, citing firewall and antivirus software as adequate defences, and dismissing the need for further investment. Investigations have since highlighted vulnerabilities in the company's outdated technical systems and a lack of staff training on cybersecurity protocols. Propose a sociotechnical redesign of the system, addressing both technological and organisational shortcomings to prevent future incidents.
+
+------------------------------------------------------------
+
+[2025-06-18 | Part I | Question 1]
+What is Stuxnet? How does it work and what lessons can we draw from it?
+
+[2025-06-18 | Part I | Question 2]
+Symmetrical Challenge Authentication Systems, Advantages and Disadvantages.
+
+[2025-06-18 | Part I | Question 3]
+DNS cache poisoning. What is it and how does it work? Describe the various cache poisoning attacks.
+
+[2025-06-18 | Part I | Question 4]
+Describe the screened host gateway firewall architecture indicating actors, advantages and disadvantages.
+
+[2025-06-18 | Part I | Question 5]
+(SE) (I don't remember the exact question) Explain the terms epistemic asymmetry, technocratic dominance and technocratic replacement.
+
+------------------------------------------------------------
+
+[2025-09-16 | Part I | Question 1]
+AAA stands for:
+◦ Authentication, Authorization, Access Control = identify the user, then verify if it is authorized, and finally permit or deny access
+◦ Authentication, Authorization, Availability = identify the user, then verify if it is authorized and guarantee the availability of the system
+◦ Availability, Authentication, Authorization = check if the system is available, then identify the user, and finally verify if it is authorized
+◦ Authentication, Authentication, Authorization = identify the user twice (e.g., via a normal password and then with a one-time password), then permit or deny access
+◦ Authentication, Authorization, Accounting = identify the user, then verify if it is authorized, and record the user activity towards the system (e.g., time when the user connected and disconnected)
+
+[2025-09-16 | Part I | Question 2]
+The defence-in-depth concept is related to:
+◦ Placing the defence as far as possible from the attacker
+◦ Placing the defence as close as possible to the attacker
+◦ Attacking the enemy in depth (i.e., penetrating its network before it can start its attack)
+◦ Creating multiple defence lines
+◦ None of above
+
+[2025-09-16 | Part I | Question 3]
+What is the minimum acceptable length (in bits) for the following cryptographic parameters in 2025?
+- Key for symmetric encryption:
+- Key for asymmetric encryption:
+- Output of a hash function:
+
+[2025-09-16 | Part I | Question 4]
+Briefly explain how the DHCP protocol works, by identifying its weaknesses, and describe which kind of attacks can be performed by exploiting these weaknesses.
+
+[2025-09-16 | Part I | Question 5]
+A user U must decide if to protect a file F with a MAC or with a digital signature. Describe - with support of formulas - the operations to be performed in each case and list the relative advantages and disadvantages.
+
+[2025-09-16 | Part I | Question 6]
+List all the security properties offered by TLS protocol. For each property tell: (a) if it is compulsory or optional (b) by which technique it is implemented (c) which parameters (if any) are used in implementing the technique.
+
+[2025-09-16 | Part I | Question 7]
+Draw the scheme of a dual-homed gateway firewall architecture, explain the functionality of its various components and their configurations, and discuss advantages and disadvantages of this architecture.
+
+[2025-09-16 | Part I | Question 8]
+Explain how the ARP protocol works, by identifying its weaknesses, and describe which kind of attacks can be performed by exploiting these weaknesses.
+
+[2025-09-16 | Part I | Question 9]
+(SE) After clarifying who coined the term, provide a precise definition of the concept of "sociological imagination". Finally, briefly argue how this concept can be applied in the field of Social Engineering.
+
+[2025-09-16 | Part I | Question 10]
+(SE) In a small town, several residents have reported receiving emails claiming to be from the mayor's office. These emails request recipients to verify their personal information in order to process a new tax rebate programme. Local authorities are investigating the incident. Analyse this situation using the concepts of "norms" and "roles", and propose sociologically informed prevention strategies.
+
+[2025-09-16 | Part I | Question 11]
+(SE, AISS) Regarding the 10th definition of cybersecurity, explain the meaning of "misalignment between de facto and de jure property rights". Support your explanation with examples.
+
+[2025-09-16 | Part I | Question 12]
+(SE, AISS) Analyse a case similar to the one in the simulation, discussing latent variables and Cialdini's principles, and propose socio-technical solutions.
+
+------------------------------------------------------------
+
+[Simulation January 2026 | Part I | Question 1]
+Explain the steps and operations needed to verify the validity of a digital signature S (computed with RSA-2048 and SHA-256) over a document D. Assume that the X.509 certificate C of the signer is available and trusted. Whenever possible, write the formula corresponding to the operation described.
+
+[Simulation January 2026 | Part I | Question 2]
+Briefly explain how the DHCP protocol works, identify its weaknesses, and describe which kind of attacks can be performed by exploiting those weaknesses.
+
+[Simulation January 2026 | Part I | Question 3]
+(SE) Early forms of cyber-related deviance, such as phone phreaking, are often described as technical exploits of communication systems. Drawing on the sociological perspective introduced in this module, explain why phone phreaking can also be interpreted as a socio-technical phenomenon. In your answer, discuss the role of informal knowledge, norms, experimentation, and the relationship between users and technological infrastructures. Your analysis should show how these early practices anticipate key logics later exploited in Social Engineering.
+
+[Simulation January 2026 | Part I | Question 4]
+(SE) A medium-sized organisation is characterised by a strong internal culture centred on a highly respected leader, whose decisions are rarely questioned. Informal norms emphasise responsiveness, loyalty, and trust in senior figures. During a busy period, a message is circulated requesting rapid action on a sensitive operational matter, framed as aligned with the leader's established priorities and past practices. The request bypasses formal procedures and is treated as legitimate due to its perceived origin and tone.
+Using the analytical perspective developed in the module, address two of the following tasks (your choice), within the given space:
+- Identify the main socio-technical vulnerabilities exploited in the scenario
+- Determine the social or cognitive mechanisms that made the incident plausible and effective
+- Propose at least two layered mitigation strategies, focusing on organisational culture and communication-related or training practices.
+
+------------------------------------------------------------
+
+[2026-01-30 | Part I | Question 1]
+Mark the properties that HMAC offers:
+◦ Authenticity
+◦ Integrity
+◦ Non-repudiation
+◦ Confidentiality
+◦ None of the above
+
+[2026-01-30 | Part I | Question 2]
+The need-to-know concept states that: (mark all that apply):
+◦ The administrator must know the minimum necessary to perform privileged activities
+◦ The user must know the minimum necessary to perform normal activities
+◦ The user must know the minimum necessary to perform privileged activities
+◦ ?
+
+[2026-01-30 | Part I | Question 3]
+Mark the balanced cryptosystem(s):
+◦ AES-256 - SHA-256
+◦ AES-128 - SHA-256
+◦ AES-128 - RSA-2048
+◦ AES-256 - SHA-512 - RSA-4096
+
+[2026-01-30 | Part I | Question 4]
+Explain DDoS attacks, their characteristics, structure, and ways to prevent them (if any).
+
+[2026-01-30 | Part I | Question 5]
+Briefly explain how the DHCP protocol works, by identifying its weaknesses, and describe which kind of attacks can be performed by exploiting these weaknesses.
+
+[2026-01-30 | Part I | Question 6]
+Draw the schema of a dual-homed gateway firewall architecture, explain the functionality of its various components and their configurations, and discuss advantages and disadvantages of this architecture.
+
+[2026-01-30 | Part I | Question 7]
+Explain the TOTP protocol, its features, the operations performed on both sides, and its advantages and disadvantages.
+
+[2026-01-30 | Part I | Question 8]
+Channel security vs data security: their characteristics, the properties they offer, the advantages and disadvantages.
+
+[2026-01-30 | Part I | Question 9]
+(SE) ?
+
+[2026-01-30 | Part I | Question 10]
+(SE) ?
+
+------------------------------------------------------------
+
+[2026-02-17 | Part I | Question 1]
+AAA stands for:
+◦ Authentication, Authorization, Access Control = identify the user, then verify if it is authorized, and finally permit or deny access
+◦ Authentication, Authorization, Availability = identify the user, then verify if it is authorized and guarantee the availability of the system
+◦ Availability, Authentication, Authorization = check if the system is available, then identify the user, and finally verify if it is authorized
+◦ Authentication, Authentication, Authorization = identify the user twice (e.g., via a normal password and then with a one-time password), then permit or deny access
+◦ Authentication, Authorization, Accounting = identify the user, then verify if it is authorized, and record the user activity towards the system (e.g., time when the user connected and disconnected)
+
+[2026-02-17 | Part I | Question 2]
+AES-256-GCM offers:
+◦ Authenticity
+◦ Integrity
+◦ Non-repudiation
+◦ Confidentiality
+
+[2026-02-17 | Part I | Question 3]
+IPS is:
+◦ ?
+◦ ?
+◦ ?
+◦ None of the above. (Footnote in PDF: All answers were not related to an Intrusion Prevention System, so no answer was correct.)
+
+[2026-02-17 | Part I | Question 4]
+Explain how the ARP protocol works, by identifying its weaknesses, and describe which kind of attacks can be performed by exploiting these weaknesses.
+
+[2026-02-17 | Part I | Question 5]
+List all the security properties offered by TLS protocol. For each property tell: (a) if it is compulsory or optional (b) by which technique it is implemented (c) which parameters (if any) are used in implementing the technique.
+
+[2026-02-17 | Part I | Question 6]
+A user U must decide if to protect a file F with a MAC or with a digital signature. Describe - with support of formulas - the operations to be performed in each case and list the relative advantages and disadvantages.
+
+[2026-02-17 | Part I | Question 7]
+Explain what is the asymmetric CRA protocol, describe its steps with the computations performed (at each side) and the messages exchanged, then comment upon its strong and weak points.
+
+[2026-02-17 | Part I | Question 8]
+Draw the schema of an IPsec Basic VPN architecture, explain the configuration of its components and discuss its advantages and disadvantages.
+
+[2026-02-17 | Part I | Question 9]
+(SE) Describe cyber-enabled and cyber-dependent crimes + ?
+
+[2026-02-17 | Part I | Question 10]
+(SE) A company employee, who does not attribute significant importance to cybersecurity threats, routinely shares information on a professional networking platform about projects developed within the organization, internal workflows, and other operational details related to the company.
+Over time, an individual presenting themselves as a legitimate and professionally credible figure initiates contact with this employee. The individual begins by offering informal advice and technical assistance, including guidance related to domain management and other work-related topics. Through repeated interactions, a relationship of familiarity and trust gradually develops between the two.
+At a later stage, the external individual asks the employee to perform a task that appears only slightly outside the scope of their normal responsibilities. The request does not initially raise suspicion and is perceived as consistent with prior interactions. Several months later, confidential company documents are discovered on the dark web.
+Using the analytical framework discussed during the course, answer two out of the following three questions:
+- Explain, from a socio-technical perspective, which vulnerabilities were exploited in this scenario.
+- Explain which factors contributed to the successful deception of the employee.
+- ?

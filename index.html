@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="Un unico spazio di quiz per Embedded OS e Information System Security.">
+  <title>Quiz unico — due materie</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="./" aria-label="Quiz unico, pagina iniziale">
+        <span class="brand-mark">q</span><span class="brand-name">STUDIO<br><strong>QUIZ</strong></span>
+      </a>
+      <div class="sidebar-intro">
+        <p class="eyebrow">IL TUO SPAZIO DI STUDIO</p>
+        <h1>Due materie.<br>Un solo sistema.</h1>
+        <p class="muted">Scegli il corso, avvia una sessione e tieni traccia dei tuoi progressi.</p>
+      </div>
+      <p class="field-label">MATERIA</p>
+      <div id="subjectTabs" class="subject-tabs" role="tablist" aria-label="Scegli la materia">
+        <button class="subject-tab is-active" type="button" role="tab" aria-selected="true" data-subject="eos">
+          <span class="subject-symbol">01</span><span><strong>Embedded OS</strong><small>Architectures</small></span><span class="tab-arrow">↗</span>
+        </button>
+        <button class="subject-tab" type="button" role="tab" aria-selected="false" data-subject="iss">
+          <span class="subject-symbol">02</span><span><strong>Information System</strong><small>Security</small></span><span class="tab-arrow">↗</span>
+        </button>
+      </div>
+      <div class="sidebar-note"><span class="note-icon">✦</span><div><strong>Il tuo ritmo, le tue regole</strong><p>Progressi e appunti restano in questo browser.</p></div></div>
+      <div class="sidebar-foot"><span class="status-dot"></span><span id="bankLoadLabel">Caricamento archivio…</span></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><p class="eyebrow">QUIZ MULTIMATERIA</p><p class="topbar-caption">Allenati con le domande dei tuoi corsi</p></div>
+        <div class="local-badge"><span>●</span> Dati solo locali</div>
+      </header>
+      <section class="course-banner">
+        <div><p class="eyebrow">MATERIA SELEZIONATA</p><h2 id="courseTitle">Embedded OS &amp; Architectures</h2><p id="courseDescription">Domande di Embedded Operating Systems and Architectures.</p></div>
+        <div class="banner-mark" aria-hidden="true"><span>Q</span><i></i><i></i><i></i></div>
+      </section>
+
+      <section id="homeView" class="home-view">
+        <div class="section-heading">
+          <div><p class="eyebrow">PANORAMICA</p><h2>Pronto per ripassare?</h2></div>
+          <p id="sourceSummary" class="source-summary">Lettura dei file di domande…</p>
+        </div>
+        <div class="stats-grid" aria-live="polite">
+          <article class="stat-card stat-card-primary"><div class="stat-top"><span>DOMANDE</span><span>↗</span></div><strong id="statTotal">—</strong><small>nel corso selezionato</small></article>
+          <article class="stat-card"><div class="stat-top"><span>CONOSCIUTE</span><span class="green-icon">✓</span></div><strong id="statKnown">0</strong><small>segnate come acquisite</small></article>
+          <article class="stat-card"><div class="stat-top"><span>DA RIPASSARE</span><span class="coral-icon">↻</span></div><strong id="statReview">0</strong><small>nella lista di ripasso</small></article>
+        </div>
+
+        <div class="home-grid">
+          <section class="panel setup-panel">
+            <div class="panel-heading"><div><p class="eyebrow">NUOVA SESSIONE</p><h3>Imposta il tuo quiz</h3></div><span class="heading-mark">✳</span></div>
+            <div id="loadError" class="load-error" role="alert" hidden></div>
+            <label class="form-field"><span>Sessione d’esame</span><select id="assessmentSelect"><option value="all">Tutte le sessioni</option></select></label>
+            <div class="form-row">
+              <label class="form-field"><span>Tipo di domanda</span><select id="typeSelect"><option value="all">Tutte</option><option value="choice">Scelta multipla</option><option value="open">Risposta aperta</option></select></label>
+              <label class="form-field"><span>Domande per sessione</span><select id="sessionSize"><option value="10">10 domande</option><option value="20">20 domande</option><option value="40">40 domande</option><option value="all">Tutte</option></select></label>
+            </div>
+            <label class="toggle-row"><input id="shuffleToggle" type="checkbox" checked><span class="toggle-track"></span><span>Mescola l’ordine delle domande</span></label>
+            <label class="toggle-row"><input id="reviewToggle" type="checkbox"><span class="toggle-track"></span><span>Solo domande da ripassare <b id="reviewCountTag">0</b></span></label>
+            <div class="setup-actions"><button id="startButton" class="button button-primary" type="button" disabled><span>Avvia sessione</span><span>→</span></button><p id="availableCount" class="available-count">Caricamento domande…</p></div>
+          </section>
+          <aside class="panel guide-panel">
+            <div class="guide-icon">✎</div><p class="eyebrow">COME FUNZIONA</p><h3>Rispondi.<br>Impara. Ripeti.</h3>
+            <ol class="guide-list">
+              <li><span>01</span><p>Scegli una sessione o usa tutta la banca domande.</p></li>
+              <li><span>02</span><p>Le domande con chiave vengono corrette in automatico.</p></li>
+              <li><span>03</span><p>Per le altre, confronta la risposta e autovalutati.</p></li>
+            </ol>
+            <div class="guide-foot"><span class="guide-foot-mark">i</span><p>Le domande di Information System Security non includono una chiave: il sistema non inventa soluzioni.</p></div>
+          </aside>
+        </div>
+        <section class="session-list-section">
+          <div class="list-heading"><div><p class="eyebrow">NELLA BANCA</p><h3>Sessioni disponibili</h3></div><span id="sessionTotal" class="count-pill">—</span></div>
+          <div id="assessmentList" class="assessment-list"></div>
+        </section>
+        <footer class="page-foot"><span>Creato per lo studio personale</span><span>I tuoi progressi sono salvati localmente</span></footer>
+      </section>
+
+      <section id="quizView" class="quiz-view" hidden>
+        <div class="quiz-toolbar"><button id="exitQuiz" class="text-button" type="button">← Esci dalla sessione</button><div class="quiz-counter"><strong id="questionCounter">1 / 10</strong><span id="questionSource">Sessione</span></div></div>
+        <div class="progress-track" role="progressbar" aria-label="Avanzamento sessione" aria-valuemin="0" aria-valuemax="100"><span id="progressBar"></span></div>
+        <article class="question-card">
+          <div class="question-meta"><span id="questionSubject" class="question-subject">EMBEDDED OS</span><button id="flagQuestion" class="flag-button" type="button" aria-pressed="false"><span>☆</span><span id="flagLabel">Segna da ripassare</span></button></div>
+          <p id="questionHeader" class="question-header"></p><h2 id="questionStem" class="question-stem"></h2><p id="questionHint" class="question-hint"></p>
+          <div id="answerArea" class="answer-area"></div><div id="feedbackArea" class="feedback-area" aria-live="polite"></div>
+          <div id="selfAssess" class="self-assess" hidden><p class="self-assess-title">Come è andata?</p><p class="self-assess-copy">La banca non fornisce una risposta verificabile per questa domanda. Valuta la tua preparazione.</p><div class="self-assess-actions"><button id="markKnown" class="button button-success" type="button">La sapevo</button><button id="markReview" class="button button-review" type="button">Da ripassare</button></div></div>
+          <label class="note-field"><span>Appunto personale <small>(facoltativo)</small></span><textarea id="questionNote" rows="2" placeholder="Aggiungi un promemoria per il prossimo ripasso…"></textarea></label>
+          <div class="question-actions"><button id="checkAnswer" class="button button-primary" type="button">Controlla risposta <span>→</span></button><span id="answerKeyHint" class="answer-key-hint"></span></div>
+        </article>
+        <div class="quiz-navigation"><button id="previousQuestion" class="button button-quiet" type="button">← Precedente</button><span id="navStatus" class="nav-status">Scegli una risposta per continuare</span><button id="nextQuestion" class="button button-dark" type="button">Salta →</button></div>
+      </section>
+
+      <section id="completeView" class="complete-view" hidden>
+        <div class="completion-card"><div class="completion-spark">✳</div><p class="eyebrow">SESSIONE COMPLETATA</p><h2>Un passo alla volta.<br><span>Buon lavoro.</span></h2><p id="completionCopy" class="completion-copy"></p>
+          <div class="completion-stats"><div><strong id="completionKnown">0</strong><span>acquisite</span></div><div><strong id="completionReview">0</strong><span>da ripassare</span></div><div><strong id="completionSkipped">0</strong><span>saltate</span></div></div>
+          <div class="completion-actions"><button id="reviewMissed" class="button button-review" type="button">Ripassa le domande da rivedere</button><button id="backHome" class="button button-dark" type="button">Torna alla panoramica →</button></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

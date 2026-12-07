@@ -1,0 +1,888 @@
+EMBEDDED OPERATING SYSTEMS AND ARCHITECTURES (01WMQWQ)
+EXAM-QUESTION SELECTION FOR A.Y. 2026/27 — PART 1.1 ONLY
+Source: main (6).pdf, Part I (“Questions without answers”), assessment questions from 2025/26.
+Selection basis: direct overlap with the 2026/27 course material currently published for weeks 1–7: toolchain/ELF/Make, ARM and memory-mapped I/O, boot/startup concepts, MPU/static memory, interrupts, real-time scheduling/WCET, and synchronization/FreeRTOS.
+Questions are reproduced from the PDF question-only section; answer keys are not included. Only Part 1.1 questions are selected. Linux file systems, Linux device drivers, virtual-memory paging/page replacement, and other topics not evidenced as current core material have been left out. Inclusion is a relevance filter, not a guarantee that a question will appear in the 2026/27 exam. Later course weeks may broaden the selection.
+==============================================================================
+
+2025/26 – FIRST ASSESSMENT
+------------------------------------------------------------------------------
+[2025/26 – First assessment | Part 1.1 | Question 1]
+Which of the following is a stand-alone embedded system?
+           ◦ Laptop computer
+           ◦ Cloud server
+           ◦ Smart thermostat connected to Wi-Fi
+           ◦ Digital camera
+
+[2025/26 – First assessment | Part 1.1 | Question 3]
+What is an embedded system?
+           ◦ A general-purpose computer used for various tasks
+           ◦ A software-only system
+           ◦ A microcontroller or microprocessor-based system designed to perform a specific task
+           ◦ A system that can be programmed by the end user
+
+[2025/26 – First assessment | Part 1.1 | Question 12]
+Which of the following best describes the design philosophy of the ARM architecture?
+           ◦ Complex Instruction Set Computing (CISC)
+           ◦ Stack-based instruction processing
+           ◦ Reduced Instruction Set Computing (RISC) optimized for efficiency and simplicity
+           ◦ Hybrid architecture mixing VLIW and microcoded design
+
+[2025/26 – First assessment | Part 1.1 | Question 13]
+What is the role of the Link Register (LR) during an exception or subroutine call?
+           ◦ It holds temporary arithmetic data
+           ◦ It contains the CPSR backup
+           ◦ It tracks exception type
+           ◦ It stores the return address to resume execution after the handler or function completes
+
+[2025/26 – First assessment | Part 1.1 | Question 15]
+How does ARM typically handle I/O peripherals?
+           ◦ Through dedicated I/O instructions
+           ◦ As memory-mapped devices using standard load/store instructions
+           ◦ Using direct port addressing
+           ◦ Through separate I/O controllers disconnected from the CPU
+
+[2025/26 – First assessment | Part 1.1 | Question 16]
+Which registers are typically used for function call management in ARM?
+           ◦ r0-r3 only
+           ◦ r8-r12 only
+           ◦ r13 (SP), r14 (LR), r15 (PC)
+           ◦ r1 (BP), r2 (SP), r3 (FP)
+
+[2025/26 – First assessment | Part 1.1 | Question 17]
+What is the main purpose of cross development?
+           ◦ To compile software faster using multiple CPUs
+           ◦ To develop software on a host machine that runs on a different target architecture
+           ◦ To simplify debugging by running code directly on the host
+           ◦ To merge compilation and emulation in one process
+
+[2025/26 – First assessment | Part 1.1 | Question 18]
+Which of the following steps occurs first in the compilation process?
+           ◦ Preprocessing
+           ◦ Optimization
+           ◦ Linking
+           ◦ Assembling
+
+[2025/26 – First assessment | Part 1.1 | Question 19]
+Which executable format is most widely used in modern embedded systems?
+           ◦ HEX
+           ◦ COFF
+           ◦ ELF (Executable and Linking Format)
+           ◦ a.out
+
+[2025/26 – First assessment | Part 1.1 | Question 21]
+Which section of a program contains executable instructions?
+           ◦ .heap
+           ◦ .text
+           ◦ .data
+           ◦ .bss
+
+[2025/26 – First assessment | Part 1.1 | Question 22]
+What are the main components of a cross-compilation toolchain?
+           ◦ Only a compiler and loader
+           ◦ Memory manager and scheduler
+           ◦ Cross compiler, assembler, linker, debugger, and utilities
+           ◦ Operating system and emulator
+
+[2025/26 – First assessment | Part 1.1 | Question 24]
+Where is the ELF header located within the file?
+           ◦ In the dynamic linking section
+           ◦ After the first segment
+           ◦ At the end of the section table
+           ◦ At offset zero (the very beginning of the file)
+
+[2025/26 – First assessment | Part 1.1 | Question 26]
+What does the .text section typically contain?
+           ◦ Debug symbols
+           ◦ The program’s executable machine instructions
+           ◦ Relocation information
+           ◦ Uninitialized data
+
+[2025/26 – First assessment | Part 1.1 | Question 27]
+What are the two complementary views of an ELF file?
+           ◦ Sections for linkers and segments for loaders
+           ◦ Pages for memory managers and buffers for I/O
+           ◦ Headers for linking and stacks for execution
+           ◦ Libraries for compilation and tables for debugging
+
+[2025/26 – First assessment | Part 1.1 | Question 28]
+What is an implicit rule in a Makefile?
+           ◦ A rule the user must define manually
+           ◦ A predefined rule that tells make how to build targets automatically
+           ◦ A hidden macro for silent builds
+           ◦ A deprecated syntax for variable expansion
+
+[2025/26 – First assessment | Part 1.1 | Question 29]
+What is the main advantage of using macros (variables) in Makefiles?
+           ◦ They remove the need for dependencies
+           ◦ They speed up the compilation process
+           ◦ They make the Makefile easier to maintain and modify
+           ◦ They allow conditional compilation
+
+[2025/26 – First assessment | Part 1.1 | Question 30]
+What is the purpose of the Unix ’make’ utility?
+           ◦ To execute compiled binaries
+           ◦ To test memory usage
+           ◦ To automate the process of building and maintaining programs
+           ◦ To clean up unnecessary files
+
+[2025/26 – First assessment | Part 1.1 | Question 31]
+Why is separate compilation preferred for large C projects?
+           ◦ It avoids recompiling unchanged source files, saving time
+
+           ◦ It ensures better runtime performance
+           ◦ It eliminates linking errors automatically
+           ◦ It removes the need for header files
+
+[2025/26 – First assessment | Part 1.1 | Question 32]
+What characterizes a flat OS architecture?
+           ◦ The use of virtual machines for isolation
+           ◦ No strict memory separation between application and operating system
+           ◦ Hardware-enforced task scheduling
+           ◦ A strict distinction between user and kernel space
+
+[2025/26 – First assessment | Part 1.1 | Question 33]
+What is the main role of an operating system?
+           ◦ To store user files permanently
+           ◦ To execute hardware directly without intermediaries
+           ◦ To act as a hardware driver for input/output devices
+           ◦ To manage hardware resources and provide services to application programs
+
+[2025/26 – First assessment | Part 1.1 | Question 36]
+What is a system call?
+           ◦ A function stored in user space
+           ◦ A compiler directive used for linking libraries
+           ◦ A hardware interrupt triggered by the CPU
+           ◦ A controlled entry point through which a program requests services from the OS kernel
+
+[2025/26 – First assessment | Part 1.1 | Question 37]
+Which of the following is an example of a flat architecture OS?
+           ◦ macOS
+           ◦ Linux
+           ◦ Windows NT
+           ◦ FreeRTOS
+
+[2025/26 – First assessment | Part 1.1 | Question 41]
+What distinguishes real-time systems from general-purpose systems?
+            ◦ They require tasks to complete within defined time constraints
+            ◦ They always run on single-core processors
+            ◦ They eliminate scheduling entirely
+            ◦ They prioritize user interface responsiveness
+
+[2025/26 – First assessment | Part 1.1 | Question 43]
+Which is a common assumption in classical periodic task models?
+            ◦ System overheads dominate execution time
+            ◦ All deadlines are soft and may be missed
+            ◦ Worst-case execution times are known and fixed
+            ◦ Tasks can share CPU time within the same instant
+
+[2025/26 – First assessment | Part 1.1 | Question 44]
+Which statement best describes a periodic task in real-time systems?
+            ◦ It executes only once at system startup
+            ◦ It releases jobs at a constant rate with a fixed period
+            ◦ It releases jobs unpredictably with no minimum inter-arrival time
+            ◦ It runs only when a user interacts with the system
+
+[2025/26 – First assessment | Part 1.1 | Question 45]
+The response time R i of a job is defined as:
+            ◦ Start time minus arrival time
+            ◦ Finishing time minus arrival time
+            ◦ Finish time minus start time
+            ◦ Arrival time minus finish time
+
+[2025/26 – First assessment | Part 1.1 | Question 46]
+The processor utilization factor U for a periodic task set is:
+            ◦ The sum over all tasks of C i/T i
+            ◦ The product of all C i and T i
+            ◦ The sum of all deadlines divided by periods
+
+           ◦ The maximum of all T i / C i
+
+[2025/26 – First assessment | Part 1.1 | Question 47]
+Why is Worst-Case Execution Time (WCET) central to real-time analysis?
+           ◦ It minimizes memory usage
+           ◦ It gives the average time for typical inputs
+           ◦ It bounds execution to guarantee deadlines under all inputs
+           ◦ It removes the need for scheduling
+
+[2025/26 – First assessment | Part 1.1 | Question 49]
+Consider a system scheduled with the Rate Monotonic (RM) algorithm. Three periodic tasks are defined
+    as follows:
+     Task Computation time (Ci ) Period (Ti ) Deadline (Di )
+      T1            1 ms              4 ms        4 ms
+      T2            2 ms              5 ms        5 ms
+      T3            1 ms             10 ms       10 ms
+    Assume preemption is allowed and context-switch overhead is negligible.
+    (a) Which task has the highest priority under RM scheduling (T1/T2/T3)?
+    (b) Compute the CPU utilization U .
+    (c) Compute the RMS utilization bound for 3 tasks (i.e., consider the equation expressing the sufficient
+        condition for scheduling, and report its left and right part).            ≤
+    (d) Which task is running in each interval (T1/T2/T3/IDLE)?
+         [0,1[  [1,2[    [2,3[   [3,4[   [4,5[   [5,6[ [6,7[ [7,8[        [8,9[   [9,10[
+
+         [10,11[ [11,12[ [12,13[ [13,14[ [14,15[ [15,16[ [16,17[ [17,18[ [18,19[ [19,20[
+
+
+2025/26 – SECOND ASSESSMENT
+------------------------------------------------------------------------------
+[2025/26 – Second assessment | Part 1.1 | Question 1]
+You are given 5 periodic real-time tasks, defined as follows:
+    Task Computation time C Period T Deadline D
+     T1          1              4         4
+     T2          2              5         5
+     T3          1              8         8
+     T4          2             10        10
+     T5          1             20        20
+    You must schedule these tasks over the interval [0, 20) using Rate Monotonic Scheduling (RMS) and
+    Earliest Deadline First (EDF). For each scheduling algorithm, indicate the task (T1, T2, T3, T4, T5 or
+    IDLE) running at each time unit. If a task exceeds the deadline, its current instance is killed, and the
+    scheduling continues.
+    (a) Rate Monotonic schedule:
+          0     1       2      3         4      5       6       7       8     9
+
+           10     11     12      13     14     15       16      17    18     19
+
+    (b) EDF schedule:
+          0     1         2      3       4      5       6       7       8     9
+
+           10     11     12      13     14     15       16      17    18     19
+
+    (c) Total utilization U =
+    (d) Schedulable under the RMS sufficient condition (yes/no)?
+    (e) Does EDF produce deadline misses in [0, 20) (yes/no)?
+
+[2025/26 – Second assessment | Part 1.1 | Question 2]
+Which of the following correctly describes the ’α’ field in α—β—γ notation in aperiodic task schedul-
+   ing?
+           ◦ It indicates the machine environment, e.g., uniprocessor or multiprocessor.
+           ◦ It selects the scheduling algorithm.
+           ◦ It specifies whether tasks have synchronous activations.
+           ◦ It indicates the objective function to minimize.
+
+[2025/26 – Second assessment | Part 1.1 | Question 3]
+In the context of scheduling aperiodic tasks, which of the following is TRUE?
+           ◦ They always run on a single processor.
+           ◦ They consist of an infinite sequence of identical instances with irregular activation times.
+           ◦ They always have regular activations like periodic tasks.
+           ◦ They must always be executed without preemption.
+
+[2025/26 – Second assessment | Part 1.1 | Question 4]
+In the following example of aperiodic tasks scheduled for a problem 1 | preem | Lmax , why does J3
+   preempt J2 at time t = 2?
+       J1 J2 J3 J4 J5
+    ai 0 0 2 3 6
+    Ci 1 2 2 2 2
+    di 2 5 4 10 9
+
+          ◦ Because EDF always preempts on arrival.
+          ◦ Because J2 voluntarily yields the processor.
+          ◦ Because J3 has a shorter execution time.
+          ◦ Because J3 has an earlier absolute deadline than J2.
+
+[2025/26 – Second assessment | Part 1.1 | Question 5]
+Why is a dynamic algorithm like EDF necessary for aperiodic task scheduling when tasks have unknown
+   arrival times?
+          ◦ Because EDF is non-preemptive.
+          ◦ Because tasks always have fixed execution times.
+          ◦ Because EDF cannot run without static priority assignment.
+          ◦ Because EDF must ensure that adding a new task does not violate the schedulability of already
+            accepted tasks.
+
+[2025/26 – Second assessment | Part 1.1 | Question 9]
+Polling Server problem.
+     • Periodic tasks: T1 (C = 1, T = 4), T2 (C = 1, T = 5).
+     • Polling Server: PS (C = 1, T = 5).
+     • Aperiodic jobs (served only by the polling server): A1 arrives at t = 2 with execution time 2; A2
+       arrives at t = 7 with execution time 1.
+  The scheduling window considered is [0, 15].
+   (a) Before creating the schedule, perform the sufficient schedulability test for periodic tasks + polling
+       server. The sufficient condition is Utotal =                              . Compute the utilisation:
+                                                     P
+                                                        Ci /Ti ≤
+       U (T 1) =             , U (T 2) =             . Total utilization of tasks (not server) =             .
+       Is the system schedulable under the sufficient condition of the RMS?
+
+    (b) Fill the execution timeline:
+           t0      t1     t2     t3       t4       t5       t6     t7
+
+           t8      t9     t10     t11    t12       t13      t14    t15
+
+     (c) How much execution of A1 is completed by time t = 15?
+    (d) How much execution of A2 is completed by time t = 15?
+
+[2025/26 – Second assessment | Part 1.1 | Question 10]
+Which of the following best defines a critical section?
+            ◦ It is a function used exclusively by high-priority tasks.
+            ◦ It is a piece of code that accesses a shared exclusive resource and must not be executed
+              concurrently by multiple tasks.
+            ◦ It is any loop inside a program, regardless of shared resources.
+            ◦ It is a section of code executed only once during program initialization.
+
+[2025/26 – Second assessment | Part 1.1 | Question 11]
+In FreeRTOS binary semaphores differ from mutexes because:
+            ◦ Mutexes cannot block a task.
+            ◦ Binary semaphores require nested locking.
+            ◦ Binary semaphores cannot be used for synchronization.
+            ◦ Mutexes include priority inheritance while binary semaphores do not.
+
+[2025/26 – Second assessment | Part 1.1 | Question 12]
+Priority inversion occurs when:
+            ◦ A task holds two mutexes at once.
+            ◦ A high-priority task is forced to wait for lower-priority tasks.
+            ◦ The scheduler switches tasks too frequently.
+            ◦ A lower-priority task is forced to wait for a higher-priority one.
+
+[2025/26 – Second assessment | Part 1.1 | Question 15]
+Why is busy waiting inefficient for large critical sections?
+            ◦ It forces all tasks to run non-preemptively.
+            ◦ It causes priority inversion by default.
+            ◦ It wastes an entire time slice doing no useful work.
+            ◦ It leads to memory fragmentation.
+
+[2025/26 – Second assessment | Part 1.1 | Question 16]
+Under PRIORITY INHERITANCE PROTOCOL (PIP), when a task blocks higher-priority tasks:
+            ◦ It releases all resources automatically.
+
+           ◦ It lowers its priority to avoid preemption.
+           ◦ It inherits the highest priority of the blocked tasks.
+           ◦ It is always suspended immediately.
+
+[2025/26 – Second assessment | Part 1.1 | Question 17]
+What is the fundamental cause of a race condition?
+           ◦ Use of blocking system calls.
+           ◦ Lack of hardware support for interrupts.
+           ◦ Tasks executing with different priorities.
+           ◦ Concurrent execution of critical sections that access the same shared resource.
+
+[2025/26 – Second assessment | Part 1.1 | Question 18]
+In a counting semaphore what happens in wait(S) when S→value becomes negative?
+           ◦ The calling task is blocked and placed in S’s waiting queue.
+           ◦ The semaphore is destroyed.
+           ◦ The task continues execution outside the critical section.
+           ◦ The OS disables all preemptions.
+
+[2025/26 – Second assessment | Part 1.1 | Question 19]
+What is a disadvantage of disabling interrupts to protect a critical section?
+           ◦ It works only on multiprocessor systems.
+           ◦ It prevents tasks from being created.
+           ◦ It makes interrupt latency unpredictable and harms real-time behavior.
+           ◦ It increases the memory footprint significantly.
+
+[2025/26 – Second assessment | Part 1.1 | Question 20]
+A main drawback of busy waiting (spinlocks) is:
+           ◦ It always requires priority inheritance.
+           ◦ It forces tasks into the WAITING state.
+           ◦ It cannot run on multiprocessor systems.
+           ◦ It wastes CPU cycles while waiting for the lock.
+
+[2025/26 – Second assessment | Part 1.1 | Question 21]
+Consider the following pseudo-code. Three periodic processes share a single critical section protected by
+    a binary semaphore S, initially set to 1.
+     Assumptions:
+      • All processes are created at time t = 0.
+      • delay(k) suspends the process for k time units.
+      • The scheduler is preemptive fixed-priority, with Priority(P1) > Priority(P2) > Priority(P3).
+      • When wait(S) is called and S = 0, the process is blocked and inserted in S’s waiting queue in
+        FIFO order.
+      • When signal(S) is called and there are blocked processes, the first process in S’s queue becomes
+        READY.
+
+ 1   // Binary semaphore : S = 1
+ 2
+
+ 3   // Process P1 ( high priority )
+ 4   while ( true ) {
+ 5       delay (1) ;    // initial phase work
+ 6       wait ( S ) ;
+ 7       // critical section CS1 ( takes some time )
+ 8       signal ( S ) ;
+ 9       delay (20) ; // rest of the period
+
+10   }
+11
+
+12   // Process P2 ( medium priority )
+13   while ( true ) {
+14       delay (2) ;    // initial phase work
+15       wait ( S ) ;
+16       // critical section CS2 ( takes some time )
+17       signal ( S ) ;
+18       delay (20) ;
+19   }
+20
+
+21   // Process P3 ( low priority )
+22   while ( true ) {
+23       // no initial delay
+24       wait ( S ) ;
+25       // critical section CS3 ( takes some time )
+26       signal ( S ) ;
+27       delay (20) ;
+28   }
+
+     All three processes start their first iteration at t = 0.
+     (a) Which process is the first to enter the critical section?
+     (b) After the first process leaves the critical section and performs signal(S), which process is the
+         second to enter the critical section (during their first iteration)?
+     (c) Which process is the third to enter the critical section (during its first iteration)?
+
+[2025/26 – Second assessment | Part 1.1 | Question 22]
+What is the primary purpose of hardware interrupts in embedded systems?
+             ◦ To allow external or asynchronous events to interrupt normal program flow and trigger dedi-
+               cated handling code.
+             ◦ To replace the scheduler in managing multitasking.
+             ◦ To prevent tasks from running concurrently.
+             ◦ To periodically reset the CPU to ensure stable execution.
+
+[2025/26 – Second assessment | Part 1.1 | Question 23]
+What is the main purpose of CMSIS in ARM-based systems?
+             ◦ To enforce real-time scheduling policies in firmware.
+             ◦ To emulate peripherals for non-ARM targets.
+             ◦ To provide standardized interfaces for processor features and peripherals across ARM devices.
+             ◦ To automatically generate FreeRTOS tasks.
+
+[2025/26 – Second assessment | Part 1.1 | Question 24]
+What is the purpose of a deferred interrupt mechanism?
+             ◦ To move time-consuming processing out of the ISR and into a task that runs later.
+             ◦ To delay an interrupt until all tasks complete their execution.
+             ◦ To permanently disable interrupts after the first event.
+             ◦ To convert all interrupts into polling operations.
+
+[2025/26 – Second assessment | Part 1.1 | Question 25]
+Which of the following is true about ISRs (interrupt service routines) in FreeRTOS?
+             ◦ They may block like regular tasks.
+             ◦ They automatically inherit the priority of the highest-priority task.
+             ◦ They run in the same context as the currently scheduled task.
+             ◦ They must only call FreeRTOS API functions that end with “FromISR”.
+
+[2025/26 – Second assessment | Part 1.1 | Question 26]
+A hardware timer interrupt is typically used to:
+            ◦ Store data persistently in flash memory.
+            ◦ Generate periodic events such as system ticks or scheduled callbacks.
+            ◦ Trigger context switches only for high-priority tasks.
+            ◦ Disable all other interrupts during execution.
+
+[2025/26 – Second assessment | Part 1.1 | Question 27]
+What is the role of the interrupt vector table in a microcontroller?
+            ◦ It defines the order in which tasks are scheduled.
+            ◦ It stores the priority of each interrupt at runtime.
+            ◦ It maps each interrupt source to the function address of its corresponding ISR.
+            ◦ It contains heap allocations for the kernel.
+
+[2025/26 – Second assessment | Part 1.1 | Question 28]
+Why should variables modified inside an ISR often be declared “volatile”?
+            ◦ To prevent the compiler from optimizing away reads or writes to variables modified outside
+              normal program flow.
+            ◦ To allow the ISR to block until the variable changes.
+            ◦ To move the variable into a protected memory region.
+            ◦ To ensure the variable cannot be accessed by tasks.
+
+[2025/26 – Second assessment | Part 1.1 | Question 32]
+What characterizes a GPIO configured as an input?
+            ◦ It cannot trigger interrupts.
+            ◦ It reads external signals without significantly affecting the driving circuit.
+            ◦ It actively drives the line high or low.
+            ◦ It always requires an external pull-down resistor.
+
+[2025/26 – Second assessment | Part 1.1 | Question 34]
+Which statement describes polling?
+           ◦ Polling guarantees the lowest possible latency.
+           ◦ The CPU repeatedly checks device status to determine whether service is needed.
+           ◦ The device triggers the CPU immediately through a dedicated signal.
+           ◦ Polling requires no CPU involvement during checking.
+
+[2025/26 – Second assessment | Part 1.1 | Question 35]
+How does memory-mapped I/O allow the CPU to access a peripheral?
+           ◦ By mapping each device to a dedicated interrupt vector.
+           ◦ By storing peripheral data inside the CPU register file.
+           ◦ By assigning peripheral registers to addresses in the CPU’s memory space.
+           ◦ By requiring special machine instructions only available in kernel mode.
+
+[2025/26 – Second assessment | Part 1.1 | Question 37]
+What is a key characteristic of UART communication?
+           ◦ It guarantees error-free transmission without parity.
+           ◦ It supports multi-master architectures.
+           ◦ It is asynchronous and does not transmit a clock signal.
+           ◦ It requires four wires for data transfer.
+
+
+2025/26 – THIRD ASSESSMENT
+------------------------------------------------------------------------------
+[2025/26 – Third assessment | Part 1.1 | Question 21]
+Which memory allocation strategy is preferred in real-time systems?
+           ◦ Dynamic allocation
+           ◦ Compaction-based allocation
+           ◦ Static partitioning
+           ◦ Paging with swapping
+
+
+2026-01-28
+------------------------------------------------------------------------------
+[2026-01-28 | Part 1.1 | Question 4]
+Consider a system scheduled with the Rate Monotonic (RM) algorithm. Three periodic tasks are defined
+   as follows:
+    Task Computation time (Ci ) Period (Ti ) Deadline (Di )
+     T1            1 ms              4 ms        4 ms
+     T2            2 ms              5 ms        5 ms
+     T3            1 ms             10 ms       10 ms
+  Assume preemption is allowed and context-switch overhead is negligible.
+   (a) Which task has the highest priority under RM scheduling (T1/T2/T3)?
+   (b) Compute the CPU utilization U .
+   (c) Compute the RMS utilization bound for 3 tasks (hyperbolic bound), reporting the left and right
+       part of the equation.           ≤
+
+     (d) Which task is running in each interval (T1/T2/T3/IDLE)?
+          [0,1[  [1,2[    [2,3[   [3,4[   [4,5[   [5,6[ [6,7[ [7,8[          [8,9[   [9,10[
+
+          [10,11[ [11,12[ [12,13[ [13,14[ [14,15[ [15,16[ [16,17[ [17,18[ [18,19[ [19,20[
+
+[2026-01-28 | Part 1.1 | Question 5]
+Consider the following pseudo-code. Three periodic processes share a single critical section protected by
+    a binary semaphore S, initially set to 1.
+     Assumptions:
+       • All processes are created at time t = 0.
+       • delay(k) suspends the process for k time units.
+       • The scheduler is preemptive fixed-priority, with Priority(P1) > Priority(P2) > Priority(P3).
+       • When wait(S) is called and S = 0, the process is blocked and inserted in S’s waiting queue in
+         FIFO order.
+       • When signal(S) is called and there are blocked processes, the first process in S’s queue becomes
+         READY.
+
+1    // Binary semaphore : S = 1
+2
+
+3    // Process P1 ( high priority )
+4    while ( true ) {
+5        delay (1) ;    // initial phase work
+6        wait ( S ) ;
+7        // critical section CS1 ( takes some time )
+8        signal ( S ) ;
+9        delay (20) ; // rest of the period
+10   }
+11
+
+12   // Process P2 ( medium priority )
+13   while ( true ) {
+14       delay (2) ;    // initial phase work
+15       wait ( S ) ;
+16       // critical section CS2 ( takes some time )
+17       signal ( S ) ;
+18       delay (20) ;
+19   }
+20
+
+21   // Process P3 ( low priority )
+22   while ( true ) {
+23       // no initial delay
+24       wait ( S ) ;
+25       // critical section CS3 ( takes some time )
+26       signal ( S ) ;
+27       delay (20) ;
+28   }
+
+     All three processes start their first iteration at t = 0.
+     (a) Which process is the first to enter the critical section?
+     (b) After the first process leaves the critical section and performs signal(S), which process is the
+         second to enter the critical section (during their first iteration)?
+     (c) Which process is the third to enter the critical section (during its first iteration)?
+
+[2026-01-28 | Part 1.1 | Question 6]
+Real-time systems are defined by:
+
+           ◦ Their requirement to complete tasks within a specific time period
+           ◦ Their programmability by the end user
+           ◦ Their small physical size
+           ◦ Their ability to connect to a network
+
+[2026-01-28 | Part 1.1 | Question 9]
+The EDF guarantee test evaluates:
+           ◦ Whether the new task’s demand plus existing workload fits before their deadlines.
+           ◦ Whether task deadlines are sorted alphabetically.
+           ◦ Whether processing time equals deadline for each task.
+           ◦ Whether all tasks have synchronous arrivals.
+
+[2026-01-28 | Part 1.1 | Question 11]
+What happens when a task is inside its critical section?
+           ◦ All interrupts are disabled automatically.
+           ◦ Other tasks requiring the same shared exclusive resource must wait.
+           ◦ Other tasks can enter the critical section if they have higher priority.
+           ◦ The OS immediately switches to a different task.
+
+[2026-01-28 | Part 1.1 | Question 12]
+FreeRTOS mutexes are mainly intended for:
+           ◦ Mutual exclusion with priority inheritance.
+           ◦ Counting events.
+           ◦ Implementing FIFO queues.
+           ◦ Communication between ISRs and tasks.
+
+[2026-01-28 | Part 1.1 | Question 14]
+What happens when a hardware interrupt occurs while a task is executing?
+           ◦ All tasks are suspended until the interrupt handler releases a semaphore.
+           ◦ The task permanently terminates and must be restarted.
+           ◦ The CPU temporarily stops the task and executes the corresponding interrupt service routine.
+           ◦ The interrupt is ignored unless the task explicitly polls for it.
+
+[2026-01-28 | Part 1.1 | Question 15]
+Why must ISRs be kept as short as possible in a real-time system?
+           ◦ Because the scheduler is disabled while tasks execute.
+           ◦ Because they delay the execution of ready tasks by preempting them.
+           ◦ Because long ISRs automatically lower the CPU clock frequency.
+           ◦ Because they cannot access shared variables.
+
+[2026-01-28 | Part 1.1 | Question 23]
+What is the main function of the Memory Management Unit (MMU)?
+           ◦ Translate virtual addresses to physical addresses
+           ◦ Manage file systems
+           ◦ Handle I/O interrupts
+           ◦ Schedule processes
+
+[2026-01-28 | Part 1.1 | Question 24]
+Why is dynamic memory allocation discouraged in real-time systems?
+           ◦ Allocation time is non-deterministic
+           ◦ It prevents multitasking
+           ◦ It wastes too much memory
+           ◦ It requires hardware support
+
+[2026-01-28 | Part 1.1 | Question 26]
+What is a key advantage of ARM’s multiple register load/store instructions?
+           ◦ They avoid the need for branching
+           ◦ They increase data transfer efficiency by reducing instruction count
+           ◦ They execute in parallel with ALU operations
+           ◦ They bypass the register file
+
+[2026-01-28 | Part 1.1 | Question 27]
+What is the smallest unit of data addressable in ARM’s memory system?
+           ◦ A byte (8 bits)
+           ◦ A half-word (16 bits)
+           ◦ A word (32 bits)
+           ◦ A double word (64 bits)
+
+[2026-01-28 | Part 1.1 | Question 28]
+What is the fundamental difference between the host and target in a cross-development setup?
+           ◦ The host has no operating system
+           ◦ The target performs compilation, and the host runs the program
+           ◦ The host executes the compiler, while the target executes the final binary
+           ◦ Both systems must share identical architectures
+
+[2026-01-28 | Part 1.1 | Question 29]
+What is the purpose of the linking phase?
+           ◦ To generate debug symbols
+
+           ◦ To perform syntax checking
+           ◦ To convert assembly code into machine code
+           ◦ To combine object files and libraries into a single executable
+
+[2026-01-28 | Part 1.1 | Question 31]
+Which ELF file types exist according to the standard?
+           ◦ Object, Binary, Symbol, and Dynamic
+           ◦ Static, Dynamic, Hybrid, and System
+           ◦ Relocatable, Executable, Shared Object, and Core
+           ◦ Boot, Library, Dump, and Link
+
+[2026-01-28 | Part 1.1 | Question 32]
+What does the compiler option ’-c’ do when compiling C files?
+           ◦ It cleans all temporary files
+           ◦ It converts binary to source code
+           ◦ It compiles and links all files into an executable
+           ◦ It compiles the source file into an object (.o) file without linking
+
+[2026-01-28 | Part 1.1 | Question 36]
+What is the main advantage of Round Robin scheduling?
+           ◦ It ensures fairness among processes by giving each one equal CPU time slices
+           ◦ It guarantees the shortest turnaround time
+           ◦ It prioritizes I/O-bound processes automatically
+           ◦ It minimizes context switching time
+
+[2026-01-28 | Part 1.1 | Question 39]
+Which statement is true for hard real-time systems?
+           ◦ They ignore process priorities
+           ◦ They use dynamic scheduling exclusively
+           ◦ Deadlines can occasionally be missed without consequence
+           ◦ Missing a deadline results in system failure or unacceptable behavior
+
+[2026-01-28 | Part 1.1 | Question 40]
+In the standard model, deadlines for periodic tasks are often assumed to be:
+           ◦ Soft and independent from the period
+           ◦ Hard and equal to the period
+           ◦ Equal to twice the execution time
+           ◦ Always shorter than the execution time
+
+[2026-01-28 | Part 1.1 | Question 41]
+What characterizes an aperiodic task?
+           ◦ Jobs are released without a fixed period, but may have an average rate
+           ◦ Jobs are released only when a hardware interrupt occurs
+           ◦ Jobs always have hard deadlines equal to their periods
+           ◦ Jobs are released exactly every T time units
+
+[2026-01-28 | Part 1.1 | Question 42]
+A schedule is “feasible” when:
+           ◦ All tasks share the same period
+           ◦ The number of tasks is small
+           ◦ CPU utilization is below 50%
+           ◦ All timing constraints (e.g., deadlines) are satisfied for all jobs
+
+[2026-01-28 | Part 1.1 | Question 43]
+Which factor most affects the variability of execution time?
+           ◦ Input-dependent control paths with different action sequences
+           ◦ Fixed-priority assignment method
+           ◦ File system layout
+           ◦ Compiler version numbers
+
+
+2026-02-12
+------------------------------------------------------------------------------
+[2026-02-12 | Part 1.1 | Question 1]
+Consider the following set of tasks:
+    Task Ti (period) Ci (execution time)
+     P1       3               1
+     P2       8               3
+     P3       9               2
+    (a) Test if the given task set is schedulable under RM, using the sufficient test. Provide the schedulabil-
+        ity equation that gives a sufficient condition for RM scheduling:
+        Is the scheduling feasible according to the sufficient condition (yes/no)?
+        Compute the priority of the three tasks according to the RM rule (real number truncated at the
+        second decimal digit): P1 =                 , P2 =               , P3 =
+    (b) Assume that the first job of each task arrives at time 0. Construct the schedule for the interval
+        [0, 20] (P1/P2/P3).
+          [0-1)    [1-2)  [2-3)   [3-4)   [4-5)   [5-6)    [6-7)  [7-8)   [8-9) [9-10)
+
+          [10-11) [11-12) [12-13) [13-14) [14-15) [15-16) [16-17) [17-18) [18-19) [19-20)
+
+[2026-02-12 | Part 1.1 | Question 5]
+A system that fails if a deadline is missed is called:
+           ◦ Event-driven system
+           ◦ Hard real-time system
+           ◦ Non-real-time system
+           ◦ Soft real-time system
+
+[2026-02-12 | Part 1.1 | Question 6]
+A microcontroller differs from a microprocessor because it:
+           ◦ Has higher clock speed
+           ◦ Requires external memory
+           ◦ Integrates CPU, memory, and I/O peripherals on a single chip
+           ◦ Is used in personal computers
+
+[2026-02-12 | Part 1.1 | Question 7]
+In embedded systems, reliability refers to:
+           ◦ The ability to consistently perform intended functions without failure
+           ◦ The system’s speed of execution
+           ◦ The user’s satisfaction
+           ◦ The device’s wireless connectivity
+
+[2026-02-12 | Part 1.1 | Question 8]
+How does ARM typically handle I/O peripherals?
+           ◦ Using direct port addressing
+           ◦ Through dedicated I/O instructions
+           ◦ Through separate I/O controllers disconnected from the CPU
+           ◦ As memory-mapped devices using standard load/store instructions
+
+[2026-02-12 | Part 1.1 | Question 9]
+Why is cross development often necessary in embedded systems?
+
+           ◦ Because the host cannot execute native binaries
+           ◦ Because the target board lacks sufficient resources such as disk, compiler, or display
+           ◦ To eliminate the need for debugging tools
+           ◦ Because embedded software must always run in simulation
+
+[2026-02-12 | Part 1.1 | Question 11]
+What is stored in the .bss section?
+           ◦ Uninitialized variables automatically set to zero at program start
+           ◦ Command line arguments
+           ◦ Constant read-only data
+           ◦ Function pointers
+
+[2026-02-12 | Part 1.1 | Question 12]
+What is the main role of an operating system?
+           ◦ To store user files permanently
+           ◦ To manage hardware resources and provide services to application programs
+           ◦ To act as a hardware driver for input/output devices
+           ◦ To execute hardware directly without intermediaries
+
+[2026-02-12 | Part 1.1 | Question 14]
+What is a system call?
+           ◦ A controlled entry point through which a program requests services from the OS kernel
+           ◦ A function stored in user space
+           ◦ A compiler directive used for linking libraries
+           ◦ A hardware interrupt triggered by the CPU
+
+[2026-02-12 | Part 1.1 | Question 15]
+What is the key difference between preemptive and non-preemptive scheduling?
+           ◦ Preemptive scheduling only applies to real-time systems
+           ◦ Non-preemptive scheduling uses random time slices
+           ◦ Preemptive scheduling can interrupt a running process, while non-preemptive cannot
+           ◦ Non-preemptive scheduling uses multiple CPUs
+
+[2026-02-12 | Part 1.1 | Question 17]
+What triggers a context switch?
+           ◦ An interrupt, I/O event, or preemption
+           ◦ File creation
+           ◦ Completion of compilation
+           ◦ Loading of a shared library
+
+[2026-02-12 | Part 1.1 | Question 18]
+In practice, how is WCET commonly estimated?
+           ◦ By multiplying average time by two
+           ◦ By taking a single run’s execution time
+           ◦ Static analysis and/or measurement-based profiling under stress inputs
+           ◦ By ignoring cache effects
+
+[2026-02-12 | Part 1.1 | Question 19]
+Semaphores perform better than busy waiting when:
+           ◦ Only multiprocessors are used.
+           ◦ The system lacks context-switching capability.
+           ◦ The task never blocks.
+           ◦ The critical section lasts many CPU cycles, avoiding wasted spinning.
+
+[2026-02-12 | Part 1.1 | Question 20]
+A binary semaphore initialized to 1:
+           ◦ Allows exactly one task at a time to enter the critical section.
+           ◦ Can be used only by interrupts, not tasks.
+           ◦ Provides automatic priority inheritance.
+           ◦ Prevents all tasks from entering the critical section.
+
+[2026-02-12 | Part 1.1 | Question 21]
+Atomic operations such as TestAndSet and Swap:
+           ◦ Can only be used for producer-consumer buffers.
+           ◦ Are slower than semaphore operations in all cases.
+           ◦ Allow implementing mutual exclusion without disabling interrupts.
+           ◦ Require multiple tasks to execute in lockstep.
+
+[2026-02-12 | Part 1.1 | Question 22]
+Where is the interrupt vector table typically defined in a FreeRTOS-based system?
+           ◦ Inside FreeRTOS kernel task creation code.
+           ◦ In a configuration structure generated at runtime.
+           ◦ In the startup code provided by the compiler toolchain or device-specific libraries.
+           ◦ Within user application code that defines periodic tasks.
+
+[2026-02-12 | Part 1.1 | Question 23]
+Which of the following best describes the behavior of a volatile variable?
+           ◦ It is stored in non-volatile memory such as flash.
+           ◦ Its value is always read directly from memory instead of relying on cached values.
+           ◦ Its value is automatically protected by a mutex.
+           ◦ It can only be written by interrupt service routines.
+
+[2026-02-12 | Part 1.1 | Question 25]
+Which is an advantage of memory-mapped I/O?
+           ◦ Peripherals can be accessed using standard load and store instructions.
+           ◦ All peripherals share the same data register.
+           ◦ Peripheral access does not require an address decoder.
+           ◦ It prevents multiple peripherals from coexisting on the same bus.
+
+[2026-02-12 | Part 1.1 | Question 43]
+The EDF guarantee test evaluates:
+           ◦ Whether processing time equals deadline for each task.
+           ◦ Whether task deadlines are sorted alphabetically.
+           ◦ Whether all tasks have synchronous arrivals.
+           ◦ Whether the new task’s demand plus existing workload fits before their deadlines.
+
+[2026-02-12 | Part 1.1 | Question 44]
+FreeRTOS mutexes are mainly intended for:
+           ◦ Mutual exclusion with priority inheritance.
+           ◦ Communication between ISRs and tasks.
+           ◦ Counting events.
+           ◦ Implementing FIFO queues.
+
+
+==============================================================================
+TOTAL SELECTED QUESTIONS / EXERCISES: 99
+Note: some topics (especially generic ARM details, round-robin/process-state terminology, and classic aperiodic scheduling algorithms) are only included where they overlap reasonably with the published materials; prioritize the current lecture notes and class schedule.
