@@ -5,13 +5,14 @@ Sito statico per esercitarsi con entrambe le materie da un'unica pagina. Non ric
 ## Contenuto
 
 - index.html, styles.css, app.js: interfaccia del quiz, senza dipendenze esterne.
-- data/Embedded_OS_Architectures_2026-27_Part_1_1_questions.txt: copia byte per byte del TXT EOS fornito.
-- data/information_system_security_questions.txt: copia byte per byte del TXT ISS fornito.
+- data/Embedded_OS_Architectures_2026-27_Part_1_1_questions.txt: banca di domande EOS, non modificata in questo aggiornamento.
+- data/information_system_security_questions.txt: TXT ISS con annotazioni AI-generated per le domande a scelta multipla e disclaimer incluso.
+- data/solutions.js: risposte modello e motivazioni per le domande aperte e spiegazioni per quelle chiuse.
 - .github/workflows/deploy.yml: pubblicazione automatica su GitHub Pages a ogni aggiornamento del branch main.
 
 Le due materie si selezionano dal pannello a sinistra. Si può scegliere la sessione d'esame, il tipo di domanda e la lunghezza della sessione; si può anche ripassare solo ciò che è stato segnato. Il quiz conserva stato, appunti e risposte nell'archiviazione locale del browser, senza inviarli a un server.
 
-Le domande con una chiave disponibile vengono corrette automaticamente. Per Embedded OS le chiavi provengono dal quiz Python fornito nella stessa cartella del TXT. I TXT non contengono chiavi di risposta. Information System Security si svolge quindi con autovalutazione, senza aggiungere soluzioni non presenti nei materiali. Le domande a risposta aperta usano sempre l'autovalutazione.
+Allenamento resta la modalità predefinita. Esame a tempo è un'opzione aggiuntiva con timer e correzione differita. Le chiavi EOS provengono dal quiz fornito; le risposte aggiunte al TXT ISS e i modelli/motivazioni in data/solutions.js sono generati con IA, non verificati dal docente. Per le domande aperte, confronta la tua risposta con il modello proposto.
 
 ## Pubblicazione gratuita con GitHub Pages
 
@@ -25,9 +26,6 @@ GitHub Pages è disponibile gratuitamente per repository pubblici. Un repository
 
 Se vuoi provare il sito prima di pubblicarlo, apri la cartella con un server statico locale. Aprire index.html direttamente con doppio clic può impedire al browser di leggere i TXT, perché il quiz li carica via HTTP.
 
-## Integrità dei file originali
+## File delle domande e soluzioni
 
-SHA-256 dei TXT originali e delle copie incluse nello ZIP:
-
-- Embedded OS: E71341B6F3FF3DB5419B7A3850F63F6FE84C5D2DA7311B90C9A86FF60B021E86
-- Information System Security: 5B61439ABA9BE6E85D4B7DCB320FD4954A1FCAF4E570E524905A25E0681DCB30
+Il TXT di Embedded OS non è stato modificato in questo aggiornamento. Il TXT ISS conserva le domande originali e include righe AI-generated per le risposte chiuse, come richiesto. Le risposte modello in data/solutions.js sono suggerimenti generati con IA, non soluzioni ufficiali: controllale con il materiale del corso.
