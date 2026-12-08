@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="./styles.css">
   <script src="./data/solutions.js" defer></script>
   <script src="./data/rationales.js" defer></script>
+  <script src="./data/references.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
@@ -92,7 +93,7 @@
         <article class="question-card">
           <div class="question-meta"><span id="questionSubject" class="question-subject">EMBEDDED OS</span><button id="flagQuestion" class="flag-button" type="button" aria-pressed="false"><span>☆</span><span id="flagLabel">Mark for review</span></button></div>
           <p id="questionHeader" class="question-header"></p><h2 id="questionStem" class="question-stem"></h2><p id="questionHint" class="question-hint"></p>
-          <div id="answerArea" class="answer-area"></div><div id="feedbackArea" class="feedback-area" aria-live="polite"></div><section id="solutionPanel" class="solution-panel" hidden><p class="eyebrow">AI-GENERATED STUDY SOLUTION</p><h3>Correct answer</h3><p id="solutionAnswer"></p><h3>Explanation</h3><p id="solutionWhy"></p><h3 id="solutionOptionsHeading" hidden>Why each option?</h3><ol id="solutionOptionWhy" class="option-explanations" hidden></ol></section>
+          <div id="answerArea" class="answer-area"></div><div id="feedbackArea" class="feedback-area" aria-live="polite"></div><section id="solutionPanel" class="solution-panel" hidden><p class="eyebrow">AI-GENERATED STUDY SOLUTION</p><h3>Correct answer</h3><p id="solutionAnswer"></p><h3>Explanation</h3><p id="solutionWhy"></p><h3 id="solutionOptionsHeading" hidden>Why each option?</h3><ol id="solutionOptionWhy" class="option-explanations" hidden></ol><div id="solutionReferenceBlock" class="solution-reference-block" hidden><h3>Course references</h3><ul id="solutionSources" class="source-links"></ul></div></section>
           <div id="selfAssess" class="self-assess" hidden><p class="self-assess-title">How did you do?</p><p class="self-assess-copy">Compare your response with the model answer, then rate your preparation.</p><div class="self-assess-actions"><button id="markKnown" class="button button-success" type="button">I knew it</button><button id="markReview" class="button button-review" type="button">Review later</button></div></div>
           <label class="note-field"><span>Personal note <small>(optional)</small></span><textarea id="questionNote" rows="2" placeholder="Add a reminder for your next review…"></textarea></label>
           <div class="question-actions"><button id="checkAnswer" class="button button-primary" type="button">Check answer <span>→</span></button><span id="answerKeyHint" class="answer-key-hint"></span></div>
