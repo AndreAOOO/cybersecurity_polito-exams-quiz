@@ -1,31 +1,31 @@
-# Quiz unico — Embedded OS e Information System Security
+# One quiz — Embedded OS and Information System Security
 
-Sito statico per esercitarsi con entrambe le materie da un'unica pagina. Non richiede installazioni, server applicativo, database o servizi a pagamento.
+A static study site for both subjects in one place. It needs no paid service, application server, or database.
 
-## Contenuto
+## Project files
 
-- index.html, styles.css, app.js: interfaccia del quiz, senza dipendenze esterne.
-- data/Embedded_OS_Architectures_2026-27_Part_1_1_questions.txt: banca di domande EOS, non modificata in questo aggiornamento.
-- data/information_system_security_questions.txt: TXT ISS con annotazioni AI-generated per le domande a scelta multipla e disclaimer incluso.
-- data/solutions.js: risposte modello e motivazioni per le domande aperte e spiegazioni per quelle chiuse.
-- .github/workflows/deploy.yml: pubblicazione automatica su GitHub Pages a ogni aggiornamento del branch main.
+- `index.html`, `styles.css`, `app.js`: quiz interface and behavior.
+- `data/Embedded_OS_Architectures_2026-27_Part_1_1_questions.txt`: EOS question bank; not changed in this update.
+- `data/information_system_security_questions.txt`: ISS question bank with AI-generated answer annotations for closed questions and a disclaimer.
+- `data/solutions.js`: model answers and explanations for open questions and selected closed questions.
+- `data/rationales.js`: English, option-by-option explanations for every closed question.
+- `.github/workflows/deploy.yml`: automatic GitHub Pages deployment from the `main` branch.
 
-Le due materie si selezionano dal pannello a sinistra. Si può scegliere la sessione d'esame, il tipo di domanda e la lunghezza della sessione; si può anche ripassare solo ciò che è stato segnato. Il quiz conserva stato, appunti e risposte nell'archiviazione locale del browser, senza inviarli a un server.
+Choose a subject from the sidebar, then filter by exam session and question type. You can set the session length or review only flagged questions. Progress, notes, and answers stay in this browser and are not sent to a server.
 
-Allenamento resta la modalità predefinita. Esame a tempo è un'opzione aggiuntiva con timer e correzione differita. Le chiavi EOS provengono dal quiz fornito; le risposte aggiunte al TXT ISS e i modelli/motivazioni in data/solutions.js sono generati con IA, non verificati dal docente. Per le domande aperte, confronta la tua risposta con il modello proposto.
+Practice is the default mode. Timed Exam is an optional mode with a 30, 60, or 90 minute timer and feedback shown at the end. EOS answer keys come from the supplied quiz. The ISS answer annotations and the model answers and explanations in `data/solutions.js` are AI-generated and have not been verified by the instructor. Check them against course material.
 
-## Pubblicazione gratuita con GitHub Pages
+## Free hosting with GitHub Pages
 
-GitHub Pages è disponibile gratuitamente per repository pubblici. Un repository pubblico rende visibili sul web anche i due file TXT inclusi nel pacchetto.
+GitHub Pages is available for public repositories. A public repository also makes both TXT files visible on the web.
 
-1. Estrai lo ZIP.
-2. Crea su GitHub un repository pubblico vuoto, ad esempio quiz-unico.
-3. Carica nel repository il contenuto della cartella estratta, mantenendo la struttura dei file e la cartella nascosta .github.
-4. In GitHub apri **Settings → Pages** e scegli **GitHub Actions** come sorgente di pubblicazione.
-5. Il workflow pubblica il sito dopo il caricamento sul branch main. L'indirizzo apparirà in **Settings → Pages** al termine della prima esecuzione.
+1. Create an empty public GitHub repository.
+2. Upload the project files, preserving the folder structure and the hidden `.github` directory.
+3. In **Settings → Pages**, choose **GitHub Actions** as the publishing source.
+4. The workflow deploys the site after a push to `main`. The address appears in **Settings → Pages** when the first run finishes.
 
-Se vuoi provare il sito prima di pubblicarlo, apri la cartella con un server statico locale. Aprire index.html direttamente con doppio clic può impedire al browser di leggere i TXT, perché il quiz li carica via HTTP.
+To preview locally, serve the folder with a static web server. Opening `index.html` directly may prevent the browser from loading the TXT banks because the quiz fetches them over HTTP.
 
-## File delle domande e soluzioni
+## Question file integrity
 
-Il TXT di Embedded OS non è stato modificato in questo aggiornamento. Il TXT ISS conserva le domande originali e include righe AI-generated per le risposte chiuse, come richiesto. Le risposte modello in data/solutions.js sono suggerimenti generati con IA, non soluzioni ufficiali: controllale con il materiale del corso.
+The EOS TXT was not modified in this update. The ISS TXT keeps its questions and options and includes AI-generated answer lines for closed questions, as requested. All AI-generated material is for study only, not an official answer key.
