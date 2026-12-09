@@ -10,16 +10,18 @@ A static study site for both subjects in one place. It needs no paid service, ap
 - `data/solutions.js`: model answers and explanations for open questions and selected closed questions.
 - `data/rationales.js`: English, option-by-option explanations for every closed question.
 - `data/references.js`: ISS source-page references used by the answer panels.
+- `data/eos_references.js`: EOS source-page references used by the answer panels.
+- `data/references/eos/`: copies of the EOS course slides linked by week and PDF page.
 - `data/references/`: copies of the three ISS PDFs, opened at the cited page in a new tab.
 - `.github/workflows/deploy.yml`: automatic GitHub Pages deployment from the `main` branch.
 
 Choose a subject from the sidebar, then filter by exam session and question type. You can set the session length or review only flagged questions. Progress, notes, and answers stay in this browser and are not sent to a server.
 
-Practice is the default mode. Timed Exam is an optional mode with a 30, 60, or 90 minute timer and feedback shown at the end. EOS answer keys come from the supplied quiz. The ISS answer annotations and model answers in `data/solutions.js` are AI-generated and have not been verified by the instructor. The answer panel links to relevant pages in the supplied ISS PDFs; these links support study but do not turn generated answers into an official key.
+Practice is the default mode. Timed Exam is an optional mode with a 30, 60, or 90 minute timer and feedback shown at the end. EOS answer keys come from the supplied quiz. The ISS answer annotations and model answers in `data/solutions.js` are AI-generated and have not been verified by the instructor. For both subjects, the answer panel links to relevant pages in the supplied course PDFs; these links support study but do not turn generated answers into an official key.
 
 ## Free hosting with GitHub Pages
 
-GitHub Pages is available for public repositories. A public repository also makes both TXT files and the three included source PDFs visible on the web.
+GitHub Pages is available for public repositories. A public repository also makes both TXT files and all included ISS/EOS source PDFs visible on the web.
 
 1. Create an empty public GitHub repository.
 2. Upload the project files, preserving the folder structure and the hidden `.github` directory.
