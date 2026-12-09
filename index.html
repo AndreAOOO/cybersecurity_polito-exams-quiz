@@ -11,6 +11,7 @@
   <script src="./data/rationales.js" defer></script>
   <script src="./data/references.js" defer></script>
   <script src="./data/eos_references.js" defer></script>
+  <script src="./data/generated_questions.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
@@ -63,6 +64,8 @@
             <div class="panel-heading"><div><p class="eyebrow">NEW SESSION</p><h3>Set up your quiz</h3></div><span class="heading-mark">✳</span></div>
             <div id="loadError" class="load-error" role="alert" hidden></div>
             <label class="form-field"><span>Exam session</span><select id="assessmentSelect"><option value="all">All exam sessions</option></select></label>
+            <label class="toggle-row generated-toggle"><input id="generatedToggle" type="checkbox"><span class="toggle-track"></span><span>Include AI generated exams</span></label>
+            <small class="field-help">Turn this on to show five new 10-question exams for the selected subject. Questions and solutions are AI-generated; verify them against the course sources.</small>
             <div class="form-row">
               <label class="form-field"><span>Question type</span><select id="typeSelect"><option value="all">All</option><option value="choice">Multiple choice</option><option value="open">Open response</option></select></label>
               <label class="form-field"><span>Questions per session</span><select id="sessionSize"><option value="10">10 questions</option><option value="20">20 questions</option><option value="40">40 questions</option><option value="all">All</option></select></label>
