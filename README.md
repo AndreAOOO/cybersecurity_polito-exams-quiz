@@ -22,17 +22,4 @@ Practice is the default mode. Timed Exam is an optional mode with a 30, 60, or 9
 
 Check **Include AI generated exams** to add the **AI generated** group to the exam-session selector. It contains 50 original practice questions for ISS and 50 for EOS, split into five sessions of 10 questions per subject. Each generated question includes a keyed solution, an explanation for every option, and a direct link to the relevant course PDF page. The answer choices are padded to the same character length within each question to avoid giving away the key through answer length. These are AI-generated study materials, not official exam questions or instructor-verified solutions.
 
-## Free hosting with GitHub Pages
 
-GitHub Pages is available for public repositories. A public repository also makes both TXT files and all included ISS/EOS source PDFs visible on the web.
-
-1. Create an empty public GitHub repository.
-2. Upload the project files, preserving the folder structure and the hidden `.github` directory.
-3. In **Settings → Pages**, choose **GitHub Actions** as the publishing source.
-4. The workflow deploys the site after a push to `main`. The address appears in **Settings → Pages** when the first run finishes.
-
-To preview locally, serve the folder with a static web server. Opening `index.html` directly may prevent the browser from loading the TXT banks because the quiz fetches them over HTTP.
-
-## Question file integrity
-
-The EOS TXT was not modified in this update. The ISS TXT keeps its questions and options and includes AI-generated answer lines for closed questions, as requested. All AI-generated material is for study only, not an official answer key.
